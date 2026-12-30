@@ -50,16 +50,19 @@ function startFortune() {
 
   isProcessing = true;
 
-  // 양 반응
-  sheepButton.style.transform = "scale(0.85) rotate(-8deg)";
+// 양 이미지 반응
+sheepImage.src = "assets/images/sheep_click.png";
 
-  setTimeout(() => {
-    sheepButton.style.transform = "scale(1.08) rotate(5deg)";
-  }, 150);
+// 양 버튼 애니메이션
+sheepButton.style.transform = "scale(0.85) rotate(-8deg)";
 
-  setTimeout(() => {
-    sheepButton.style.transform = "scale(1) rotate(0deg)";
-  }, 350);
+setTimeout(() => {
+  sheepButton.style.transform = "scale(1.08) rotate(5deg)";
+}, 150);
+
+setTimeout(() => {
+  sheepButton.style.transform = "scale(1) rotate(0deg)";
+}, 350);
 
   // 로딩 화면 시작
   setTimeout(() => {
@@ -200,17 +203,4 @@ nameInput.addEventListener("keydown", function(event) {
     startFortune();
   }
 
-});
-
-const sheep = document.getElementById("sheep");
-
-const sheepNormal = "assets/images/sheep.png";
-const sheepClicked = "assets/images/sheep_click.png";
-
-sheep.addEventListener("click", () => {
-  sheep.src = sheepClicked;
-
-  setTimeout(() => {
-    sheep.src = sheepNormal;
-  }, 500);
 });
