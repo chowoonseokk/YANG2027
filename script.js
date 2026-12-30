@@ -79,6 +79,8 @@ function showLoading(name) {
 
   introScreen.classList.add("hidden");
   loadingScreen.classList.remove("hidden");
+   // 양 이미지 원래대로 복구
+sheepImage.src = "assets/images/sheep.png";
 
   // 로딩 바 애니메이션 초기화
   const progress = document.querySelector(".loading-progress");
