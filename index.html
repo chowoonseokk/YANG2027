@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>YANG 2027</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- 화면 01 : 이름 입력 -->
+
+    <section id="intro-screen" class="screen">
+
+      <div class="name-box">
+
+        <input
+          type="text"
+          id="user-name"
+          placeholder="이름을 입력하세요"
+          maxlength="20"
+          autocomplete="off"
+        >
+
+      </div>
+
+      <button
+        id="sheep-button"
+        class="sheep-button"
+        type="button"
+        aria-label="양을 눌러 운세 확인하기"
+      >
+
+        <img
+          id="sheep-image"
+          src="assets/sheep.png"
+          alt="양 캐릭터"
+        >
+
+      </button>
+
+      <p class="guide-text">
+        양을 눌러 새해 운세를 확인하세요.
+      </p>
+
+    </section>
+
+
+    <!-- 화면 02 : 로딩 -->
+
+    <section id="loading-screen" class="screen hidden">
+
+      <img
+        src="assets/sheep.png"
+        class="loading-sheep"
+        alt="운세를 고르는 양"
+      >
+
+      <h2>운세를 고르는 중...</h2>
+
+      <p>잠시만 기다려 양!</p>
+
+      <div class="loading-bar">
+        <div class="loading-progress"></div>
+      </div>
+
+    </section>
+
+
+    <!-- 화면 03 : 운세 결과 -->
+
+    <section id="result-screen" class="screen hidden">
+
+      <div id="fortune-card" class="fortune-card">
+
+        <p class="result-label">
+          2027 · YOUR FORTUNE
+        </p>
+
+        <h2 id="result-name">
+          운석 양,
+        </h2>
+
+        <div class="fortune-content">
+
+          <p class="word-label">
+            2027년 당신의 단어
+          </p>
+
+          <h1 id="fortune-word">
+            태양
+          </h1>
+
+          <p id="fortune-meaning">
+            올해의 운세 풀이가 표시됩니다.
+          </p>
+
+        </div>
+
+        <p class="result-footer">
+          2027 RED SHEEP FORTUNE
+        </p>
+
+      </div>
+
+      <button id="save-button" type="button">
+        운세 이미지 저장하기
+      </button>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
