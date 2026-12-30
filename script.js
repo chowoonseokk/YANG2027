@@ -201,3 +201,16 @@ nameInput.addEventListener("keydown", function(event) {
   }
 
 });
+
+const sheep = document.getElementById("sheep");
+
+const sheepNormal = "assets/images/sheep.png";
+const sheepClicked = "assets/images/sheep_click.png";
+
+sheep.addEventListener("click", () => {
+  sheep.src = sheepClicked;
+
+  setTimeout(() => {
+    sheep.src = sheepNormal;
+  }, 500);
+});
